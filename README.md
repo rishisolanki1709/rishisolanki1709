@@ -1,137 +1,71 @@
-# Hi 👋, I'm Rishi Solanki
+<div align="center">
 
-### Java Backend Developer | Spring Boot | Microservices | REST APIs
+# Hi 👋 I'm Rishi Solanki
 
-I'm a passionate Backend Developer who enjoys building scalable, secure, and high-performance web applications. I specialize in developing RESTful APIs using Java and Spring Boot while following clean architecture and best coding practices.
+### Java Backend Developer • Spring Boot • Microservices
 
-Currently, I'm focused on improving my expertise in Backend Development, System Design, AWS, Docker, and DevOps while solving Data Structures & Algorithms problems regularly.
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Applications;Spring+Boot+%7C+Microservices+%7C+REST+APIs;Always+Learning+Something+New+🚀" />
 
----
-
-## 🚀 About Me
-
-* 💻 Backend Developer passionate about scalable systems
-* 🌱 Currently learning **AWS, Docker, Kubernetes, and System Design**
-* 🔭 Working on improving **Microservices Architecture**
-* 💡 Strong interest in Backend Engineering & Cloud Technologies
-* 🧩 Solved **150+ DSA problems** on LeetCode
-* 🎯 Looking for **Software Engineer / Backend Developer** opportunities
+</div>
 
 ---
 
-# 🛠️ Tech Stack
+### 👨‍💻 About Me
 
-### Programming Languages
-
-* Java
-* SQL
-* JavaScript
-
-### Backend
-
-* Spring Boot
-* Spring MVC
-* Spring Security
-* Hibernate / JPA
-* REST APIs
-* Microservices
-
-### Databases
-
-* MySQL
-* MongoDB
-* Redis
-
-### Authentication & Security
-
-* JWT Authentication
-* Role-Based Access Control (RBAC)
-
-### DevOps & Cloud
-
-* Docker
-* AWS (EC2, S3 - Learning)
-* Git
-* GitHub
-
-### Tools & Technologies
-
-* IntelliJ IDEA
-* VS Code
-* Postman
-* Maven
-* Linux
-
-### Concepts
-
-* Object-Oriented Programming
-* Data Structures & Algorithms
-* Multithreading
-* Collections Framework
-* Database Design
-* Design Patterns
-* SOLID Principles
-* System Design (Learning)
+* 🚀 Backend Developer passionate about scalable applications
+* 🌱 Learning **AWS • Docker • Kubernetes**
+* 💡 Love solving **DSA & System Design**
+* 🎯 Open to **Backend Developer** opportunities
 
 ---
 
-# 📌 Featured Project
-
-## 🎬 CineSphere
-
-A scalable movie ticket booking platform built using **Spring Boot Microservices**.
-
-### Features
-
-* User Authentication using JWT
-* Role-Based Authorization
-* Movie & Theatre Management
-* Show Scheduling
-* Seat Booking
-* Payment Integration
-* Redis Caching
-* RESTful APIs
-* Microservices Architecture
-
-### Tech Used
-
-Spring Boot • Spring Security • MySQL • MongoDB • Redis • Docker • JWT • REST APIs
-
----
-
-# 📊 GitHub Stats
+## ⚡ Tech Stack
 
 <p align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=rishisolanki1709&show_icons=true&theme=tokyonight"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishisolanki1709&layout=compact&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rishisolanki1709&theme=tokyonight"/>
+<img src="https://skillicons.dev/icons?i=java,spring,javascript,mysql,redis,docker,aws,git,github,linux,postman,vscode&perline=6"/>
 
 </p>
 
 ---
 
-# 🏆 Coding Profiles
+## 📈 GitHub Stats
 
-* LeetCode https://leetcode.com/u/rishisolanki_01/
-* GitHub https://github.com/rishisolanki1709
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=rishisolanki1709&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishisolanki1709&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=rishisolanki1709&theme=tokyonight&hide_border=true"/>
+
+</p>
 
 ---
 
-## 🤝 Connect With Me
+## 🌐 Connect
 
-📧 Email: rishisolanki1709@gmail.com
+<p align="center">
 
-💼 LinkedIn: [https://linkedin.com/in/your-profile](https://www.linkedin.com/in/rishi-java-dev/)
+<a href="https://www.linkedin.com/in/rishi-java-dev/"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-🌐 Portfolio: https://rishisolanki1709.github.io/MyPortfolio/
+<a href="[rishisolanki1709@gmail.com](mailto:rishisolanki1709@gmail.com)"> <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/rishisolanki_01/"> <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+</p>
 
 ---
 
-⭐ *"Consistency beats intensity. Every line of code is one step closer to mastery."*
+<p align="center">
+
+> *"Clean code. Scalable architecture. Continuous learning."*
+
+</p>
